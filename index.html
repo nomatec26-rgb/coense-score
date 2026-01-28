@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>COENSE Score</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header>
+    <h1>COENSE SCORE</h1>
+  </header>
+
+  <!-- Placar principal -->
+  <main>
+
+  <section>
+  <h2>Placar</h2>
+
+  <div>
+    <input type="text" id="inputTimeA" placeholder="Nome do Time A">
+    <h3 id="teamA">Time A</h3>
+    <p id="scoreA">0</p>
+  </div>
+
+  <span>X</span>
+
+  <div>
+    <input type="text" id="inputTimeB" placeholder="Nome do Time B">
+    <h3 id="teamB">Time B</h3>
+    <p id="scoreB">0</p>
+  </div>
+
+  <button onclick="atualizarNomes()">Atualizar nomes</button>
+</section>
+
+
+    <!-- Informações da partida -->
+    <section>
+      <p>Mapa: <span id="mapa">Mirage</span></p>
+      <p>Round: <span id="roundAtual">0</span> / <span id="roundMax">30</span></p>
+    </section>
+
+    <!-- Controles -->
+    <section>
+      <button id="btnTimeA">+ Round Time A</button>
+      <button id="btnTimeB">+ Round Time B</button>
+    </section>
+
+    <!-- Status -->
+    <section>
+      <p>Status: <strong id="status">Empate</strong></p>
+    </section>
+
+    <!-- Reset -->
+    <section>
+      <button id="reset">Resetar Partida</button>
+    </section>
+
+  </main>
+
+<section>
+  <h2>Histórico de Partidas</h2>
+  <button id="limparHistorico">Limpar histórico</button>
+  <ul id="historico"></ul>
+</section>
+
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2026 - COENSE Score</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
